@@ -263,7 +263,7 @@ without the card, and whether it was fair across skin tones.]
 with tab_me:
     st.header("About Me")
     st.markdown("""
-[Your name, and why you chose this project.]
+Hi! I'm a 10th grader from the DMV area who loves science and medicine. Last year, I traveled to Ghana and interned at a hospital, where I saw just how many newborn babies have jaundice. That experience stuck with me, especially when I learned that jaundice can be harder to spot on darker skin and that many clinics don't have the tools to measure it. That's what inspired Every Shade Counts: a simple way to screen for jaundice using just a phone and a paper card. I wasn't a coder before this project, so I learned with the help of AI, and it's been exciting to see my idea come to life. In the future, I hope to study dermatology and keep working to make healthcare fair for every skin tone.
 """)
 
 # ---------------------------------------------------------------------------
