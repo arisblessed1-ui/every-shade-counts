@@ -1,0 +1,8 @@
+# Website colors and font. Change these to restyle the whole site.
+[theme]
+base = "light"
+primaryColor = "#C8892B"
+backgroundColor = "#FFFDF8"
+secondaryBackgroundColor = "#F6EFE3"
+textColor = "#1D1D1D"
+font = "sans serif"
