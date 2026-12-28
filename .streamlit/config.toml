@@ -1,8 +1,8 @@
-# Website colors and font. Change these to restyle the whole site.
+# Website colors and font, matched to my slides
 [theme]
 base = "light"
-primaryColor = "#C8892B"
-backgroundColor = "#FFFDF8"
-secondaryBackgroundColor = "#F6EFE3"
-textColor = "#1D1D1D"
+primaryColor = "#2B6E80"              # teal buttons and highlights
+backgroundColor = "#FBF6EE"           # cream page background
+secondaryBackgroundColor = "#E7EEF0"  # light blue-gray boxes
+textColor = "#1E4C5A"                 # dark teal text
 font = "sans serif"
